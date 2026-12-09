@@ -3,6 +3,10 @@
 **GeoFedGNN: Unifying Urban Graph Federation through Ownership-Conditioned Transfer**  
 Accepted to the **AAAI 2027 Main Track**.
 
+> **Extended version with supplementary material** · [arXiv:2612.13178](https://arxiv.org/abs/2612.13178) · [Read the PDF](https://arxiv.org/pdf/2612.13178)
+>
+> The AAAI camera-ready version contains the main paper. The arXiv PDF also includes the supplementary evaluation protocols, implementation details, and additional experiments.
+
 Minwei Zhao<sup>1</sup>, Guangyu Xiang<sup>1</sup>, Zhecheng Shi<sup>1</sup>, Dailuo Zhang<sup>1</sup>, Filip Biljecki<sup>2</sup>, Weiming Zhuang<sup>3</sup>, Qiming Liu<sup>4</sup>, and Cai Wu<sup>1</sup>.
 
 <sup>1</sup> The Hong Kong University of Science and Technology (Guangzhou), Guangzhou, China<br>
