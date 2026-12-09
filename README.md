@@ -12,7 +12,7 @@ Minwei Zhao<sup>1</sup>, Guangyu Xiang<sup>1</sup>, Zhecheng Shi<sup>1</sup>, Da
 
 **Project contact** · Minwei Zhao · [m.zhao@connect.hkust-gz.edu.cn](mailto:m.zhao@connect.hkust-gz.edu.cn)
 
-[中文方法与调用指南](docs/guide.zh-CN.md) · [Package usage](#use-the-training-package)
+[Package usage](#use-the-training-package)
 
 Suppose you want to predict a prescription rate for each neighbourhood. A census office knows who lives there, an environmental agency measures air quality, and each borough holds records for its own neighbourhoods. GeoFedGNN asks two questions before training: **Who owns each feature? Who owns each area?** Those answers determine which parts of a model the participants can train together.
 
